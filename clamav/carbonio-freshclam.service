@@ -7,7 +7,7 @@ PartOf=carbonio-mta.target
 [Service]
 User=zextras
 Type=notify
-ExecStartPre=/bin/sh -c 'echo REWRITE antivirus freshclam | netcat -w 120 localhost 7171'
+ExecStartPre=/bin/sh -c 'echo REWRITE freshclam | netcat -w 120 localhost 7171'
 ExecStart=/opt/zextras/common/bin/freshclam \
   --config-file=/opt/zextras/conf/freshclam.conf \
   --quiet -d --checks=12 --foreground=true
