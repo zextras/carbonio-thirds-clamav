@@ -1,6 +1,6 @@
 pkgname="carbonio-clamav"
 pkgver="1.5.4" # renovate: datasource=repology depName=arch/clamav
-pkgrel="3"
+pkgrel="4"
 _rust_version="1.94.1"   # renovate: datasource=github-releases depName=rust-lang/rust
 _rustup_version="1.29.0" # renovate: datasource=github-releases depName=rust-lang/rustup
 pkgdesc="Anti-virus toolkit for Unix"
@@ -88,7 +88,7 @@ sha256sums=(
   'a304bbd14372caddfb9778c128c66089ef226c6486901c17e7d52c0fa876ed31'
   '759ac73b2c0e83b9b2bcb6fe346aa55c5a672425c53c8ba4830b69ad5b6d47c0'
   '2c644c4aa9c466c21cec3b1ddd22fd6f8c3579e4a3a60ca42aba8feab6a2744c'
-  'a0bef4d59bff74ed441e2e39c6806cb2e2ffae90eaa14ebc4774238d8a63f9e1'
+  '47725d583c1ef966bca258498a0e3968d1851c46589e0d3439084903d31edecd'
   'df54edd32986b4213a09069681741ba7533dc40a034a6a2b080cdf380a69fb05'
   'd67bb7f9d98ccb033f632621accf3d8a3391aa3955074af958c0def644be0ef5'
   '6c1f94857671bd044fe4dac20df1f927629c50bfbb0aa9991e6de1a73d1791a0'
